@@ -215,18 +215,6 @@ The project also reinforced the importance of relationship design, DAX filter co
 
 ---
 
-## How to View the Report
-
-1. Clone or download this repository.
-2. Open `Aldoori_capstone3.pbix` using Microsoft Power BI Desktop.
-3. Navigate through the four report pages.
-4. Use the available year and geographic slicers to explore the South Region.
-5. Reset slicer selections to return to the full analysis period.
-
-The report contains imported data. Refreshing it may require updating source file paths in Power Query to match the local environment.
-
----
-
 ## Skills Demonstrated
 
 - Data cleaning and transformation
