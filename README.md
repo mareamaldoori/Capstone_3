@@ -210,7 +210,8 @@ The project also reinforced the importance of relationship design, DAX filter co
 ## Project Deliverables
 
 - [Interactive Power BI Report](Aldoori_capstone3.pbix)
-- **PowerPoint Presentation:** Link to be added after uploading the presentation.
+- **Presentation:** [PowerPoint Presentation](https://yearuptemp-my.sharepoint.com/:p:/g/personal/maldoori_my_yearupunited_org/IQCLY6pvzeB9QIgR-YhsmFqVAYNUbRQbW1m1FCLk4eIRbZU?e=kIJDBS)
+  
 - **10-Minute Video Demonstration:** Link to be added after recording.
 
 ---
