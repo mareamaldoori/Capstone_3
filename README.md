@@ -18,11 +18,11 @@ The interactive Power BI report combines transactional data with product, geogra
 
 ## Business Objectives
 
-- Evaluate annual revenue trends and year-over-year growth from 2022 through 2025.
+- Evaluate annual revenue trends and year-over year growth from 2022 through 2025.
 - Compare online and in-store sales performance.
 - Identify leading product categories, states, and store locations.
 - Evaluate performance by regional director and state manager.
-- Identify top-selling general-audience books and authors, excluding textbooks.
+- Identify top selling general audience books and authors, excluding textbooks.
 - Communicate actionable recommendations through interactive visualizations.
 
 ---
@@ -37,12 +37,6 @@ The interactive Power BI report combines transactional data with product, geogra
 | Microsoft Excel | Source sales and reference data |
 | Git Bash and GitHub | Version control and project documentation |
 | Microsoft PowerPoint | Presentation of findings and recommendations |
-
----
-
-## Data Sources
-
-The project uses the supplied EmporiUm sales workbook and a separate text file containing book titles and author names. The source data includes online and in-store transactions, products, store locations, states, regions, management assignments, and shipping information.
 
 ---
 
@@ -73,15 +67,15 @@ A calendar table supports annual comparisons and time-intelligence calculations.
 
 | Measure | Description |
 |---|---|
-| Total Sales | Combined online and in-store revenue |
+| Total Sales | Combined online and in store revenue |
 | Total Online Sales | Revenue generated through online transactions |
 | Total Store Sales | Revenue generated through physical stores |
-| Previous Year Sales | Revenue for the corresponding prior-year period |
+| Previous Year Sales | Revenue for the corresponding prior year period |
 | YoY Growth % | Percentage change relative to previous-year revenue |
 | Online Sales % | Online revenue as a percentage of combined revenue |
 | Store Sales % | In-store revenue as a percentage of combined revenue |
 
-The measures respond dynamically to report filters. Prior-year growth is unavailable for 2022 because the analysis does not include 2021 sales. Annual growth percentages should be interpreted at the individual year level rather than using the grand-total growth percentage.
+The measures respond dynamically to report filters. Prior year growth is unavailable for 2022 because the analysis does not include 2021 sales. Annual growth percentages should be interpreted at the individual year level rather than using the grand-total growth percentage.
 
 ---
 
